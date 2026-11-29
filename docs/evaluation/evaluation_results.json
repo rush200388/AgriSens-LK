@@ -1,0 +1,735 @@
+{
+  "model_evaluation": [
+    {
+      "crop": "Tomato",
+      "test_set": "held-out",
+      "source_file": "lab_metrics_v2.json",
+      "status": "Measured",
+      "samples": 1752,
+      "correct": 1588,
+      "raw_accuracy": 0.906392694063927,
+      "macro_precision": 0.911991996441378,
+      "macro_recall": 0.9060273790536949,
+      "macro_f1": 0.9077549678745797,
+      "weighted_f1": 0.9065431676977046,
+      "coverage": 0.714041095890411,
+      "accepted_count": 1251,
+      "accepted_correct": 1211,
+      "deferred_count": 501,
+      "accepted_accuracy": 0.9680255795363709,
+      "absent_classes": [],
+      "per_class": [
+        {
+          "label": "Bacterial spot",
+          "support": 175,
+          "predicted": 164,
+          "precision": 0.9573170731707317,
+          "recall": 0.8971428571428571,
+          "f1": 0.9262536873156343
+        },
+        {
+          "label": "Early blight",
+          "support": 152,
+          "predicted": 146,
+          "precision": 0.7876712328767124,
+          "recall": 0.756578947368421,
+          "f1": 0.7718120805369126
+        },
+        {
+          "label": "Late blight",
+          "support": 175,
+          "predicted": 162,
+          "precision": 0.9444444444444444,
+          "recall": 0.8742857142857143,
+          "f1": 0.9080118694362018
+        },
+        {
+          "label": "Leaf mold",
+          "support": 144,
+          "predicted": 137,
+          "precision": 0.9562043795620438,
+          "recall": 0.9097222222222222,
+          "f1": 0.9323843416370107
+        },
+        {
+          "label": "Septoria leaf spot",
+          "support": 175,
+          "predicted": 174,
+          "precision": 0.8850574712643678,
+          "recall": 0.88,
+          "f1": 0.8825214899713467
+        },
+        {
+          "label": "Spider mite damage",
+          "support": 175,
+          "predicted": 163,
+          "precision": 0.9386503067484663,
+          "recall": 0.8742857142857143,
+          "f1": 0.9053254437869822
+        },
+        {
+          "label": "Target spot",
+          "support": 175,
+          "predicted": 190,
+          "precision": 0.8105263157894737,
+          "recall": 0.88,
+          "f1": 0.8438356164383561
+        },
+        {
+          "label": "Yellow leaf curl virus",
+          "support": 175,
+          "predicted": 173,
+          "precision": 0.9884393063583815,
+          "recall": 0.9771428571428571,
+          "f1": 0.9827586206896551
+        },
+        {
+          "label": "Mosaic virus",
+          "support": 56,
+          "predicted": 54,
+          "precision": 0.9629629629629629,
+          "recall": 0.9285714285714286,
+          "f1": 0.9454545454545454
+        },
+        {
+          "label": "Healthy",
+          "support": 175,
+          "predicted": 210,
+          "precision": 0.8285714285714286,
+          "recall": 0.9942857142857143,
+          "f1": 0.903896103896104
+        },
+        {
+          "label": "Other or unsupported",
+          "support": 175,
+          "predicted": 179,
+          "precision": 0.9720670391061452,
+          "recall": 0.9942857142857143,
+          "f1": 0.983050847457627
+        }
+      ],
+      "labels": [
+        "Bacterial spot",
+        "Early blight",
+        "Late blight",
+        "Leaf mold",
+        "Septoria leaf spot",
+        "Spider mite damage",
+        "Target spot",
+        "Yellow leaf curl virus",
+        "Mosaic virus",
+        "Healthy",
+        "Other or unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          157,
+          8,
+          2,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          115,
+          6,
+          1,
+          9,
+          1,
+          11,
+          1,
+          1,
+          6,
+          1
+        ],
+        [
+          0,
+          9,
+          153,
+          2,
+          0,
+          0,
+          8,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          131,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          8,
+          0,
+          0,
+          154,
+          1,
+          5,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          153,
+          9,
+          1,
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3,
+          4,
+          154,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          171,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          52,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          174,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          174
+        ]
+      ]
+    },
+    {
+      "crop": "Tomato",
+      "test_set": "field",
+      "source_file": "field_metrics_v2.json",
+      "status": "Not available"
+    },
+    {
+      "crop": "Potato",
+      "test_set": "held-out",
+      "source_file": "multi_models/potato/metrics.json",
+      "status": "Measured",
+      "samples": 255,
+      "correct": 245,
+      "raw_accuracy": 0.9607843137254902,
+      "macro_precision": 0.9621063559202945,
+      "macro_recall": 0.9564393939393939,
+      "macro_f1": 0.9590079842795671,
+      "weighted_f1": 0.9606008397909163,
+      "coverage": 0.7058823529411765,
+      "accepted_count": 180,
+      "accepted_correct": 177,
+      "deferred_count": 75,
+      "accepted_accuracy": 0.9833333333333333,
+      "absent_classes": [],
+      "per_class": [
+        {
+          "label": "Early blight",
+          "support": 88,
+          "predicted": 91,
+          "precision": 0.945054945054945,
+          "recall": 0.9772727272727273,
+          "f1": 0.9608938547486033
+        },
+        {
+          "label": "Late blight",
+          "support": 88,
+          "predicted": 85,
+          "precision": 0.9647058823529412,
+          "recall": 0.9318181818181818,
+          "f1": 0.9479768786127167
+        },
+        {
+          "label": "Healthy",
+          "support": 24,
+          "predicted": 23,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659574
+        },
+        {
+          "label": "Other or unsupported",
+          "support": 55,
+          "predicted": 56,
+          "precision": 0.9821428571428571,
+          "recall": 1.0,
+          "f1": 0.9909909909909909
+        }
+      ],
+      "labels": [
+        "Early blight",
+        "Late blight",
+        "Healthy",
+        "Other or unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          86,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          82,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ]
+    },
+    {
+      "crop": "Potato",
+      "test_set": "field",
+      "source_file": "multi_models/potato/field_metrics.json",
+      "status": "Not available"
+    },
+    {
+      "crop": "Rice",
+      "test_set": "held-out",
+      "source_file": "multi_models/rice/metrics.json",
+      "status": "Measured",
+      "samples": 171,
+      "correct": 137,
+      "raw_accuracy": 0.8011695906432749,
+      "macro_precision": 0.7539540816326531,
+      "macro_recall": 0.7409430438842204,
+      "macro_f1": 0.7222895082380117,
+      "weighted_f1": 0.7879993122332735,
+      "coverage": 0.19298245614035087,
+      "accepted_count": 33,
+      "accepted_correct": 30,
+      "deferred_count": 138,
+      "accepted_accuracy": 0.9090909090909091,
+      "absent_classes": [],
+      "per_class": [
+        {
+          "label": "Bacterial leaf blight",
+          "support": 17,
+          "predicted": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.23529411764705882,
+          "f1": 0.3478260869565218
+        },
+        {
+          "label": "Brown spot",
+          "support": 27,
+          "predicted": 32,
+          "precision": 0.65625,
+          "recall": 0.7777777777777778,
+          "f1": 0.711864406779661
+        },
+        {
+          "label": "Healthy",
+          "support": 15,
+          "predicted": 21,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333333
+        },
+        {
+          "label": "Leaf blast",
+          "support": 20,
+          "predicted": 14,
+          "precision": 0.8571428571428571,
+          "recall": 0.6,
+          "f1": 0.7058823529411764
+        },
+        {
+          "label": "Leaf scald",
+          "support": 16,
+          "predicted": 15,
+          "precision": 0.8,
+          "recall": 0.75,
+          "f1": 0.7741935483870969
+        },
+        {
+          "label": "Narrow brown spot",
+          "support": 17,
+          "predicted": 24,
+          "precision": 0.5833333333333334,
+          "recall": 0.8235294117647058,
+          "f1": 0.6829268292682927
+        },
+        {
+          "label": "Other or unsupported",
+          "support": 59,
+          "predicted": 59,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "labels": [
+        "Bacterial leaf blight",
+        "Brown spot",
+        "Healthy",
+        "Leaf blast",
+        "Leaf scald",
+        "Narrow brown spot",
+        "Other or unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          6,
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          21,
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          12,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59
+        ]
+      ]
+    },
+    {
+      "crop": "Rice",
+      "test_set": "field",
+      "source_file": "multi_models/rice/field_metrics.json",
+      "status": "Not available"
+    },
+    {
+      "crop": "Chilli",
+      "test_set": "held-out",
+      "source_file": "multi_models/chilli/metrics.json",
+      "status": "Measured",
+      "samples": 123,
+      "correct": 98,
+      "raw_accuracy": 0.7967479674796748,
+      "macro_precision": 0.7406970693415706,
+      "macro_recall": 0.7436292270531402,
+      "macro_f1": 0.7123330006832812,
+      "weighted_f1": 0.7878243612110304,
+      "coverage": 0.25203252032520324,
+      "accepted_count": 31,
+      "accepted_correct": 29,
+      "deferred_count": 92,
+      "accepted_accuracy": 0.9354838709677419,
+      "absent_classes": [],
+      "per_class": [
+        {
+          "label": "Cercospora leaf spot",
+          "support": 23,
+          "predicted": 23,
+          "precision": 0.782608695652174,
+          "recall": 0.782608695652174,
+          "f1": 0.782608695652174
+        },
+        {
+          "label": "Healthy",
+          "support": 10,
+          "predicted": 21,
+          "precision": 0.42857142857142855,
+          "recall": 0.9,
+          "f1": 0.5806451612903225
+        },
+        {
+          "label": "Mite or thrips damage",
+          "support": 16,
+          "predicted": 7,
+          "precision": 0.7142857142857143,
+          "recall": 0.3125,
+          "f1": 0.43478260869565216
+        },
+        {
+          "label": "Possible nutrient deficiency",
+          "support": 15,
+          "predicted": 11,
+          "precision": 0.6363636363636364,
+          "recall": 0.4666666666666667,
+          "f1": 0.5384615384615385
+        },
+        {
+          "label": "Powdery mildew",
+          "support": 15,
+          "predicted": 17,
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1": 0.9375
+        },
+        {
+          "label": "Other or unsupported",
+          "support": 44,
+          "predicted": 44,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "labels": [
+        "Cercospora leaf spot",
+        "Healthy",
+        "Mite or thrips damage",
+        "Possible nutrient deficiency",
+        "Powdery mildew",
+        "Other or unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          2,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          5,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          4,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          44
+        ]
+      ]
+    },
+    {
+      "crop": "Chilli",
+      "test_set": "field",
+      "source_file": "multi_models/chilli/field_metrics.json",
+      "status": "Not available"
+    }
+  ],
+  "local_api_tests": [
+    {
+      "id": "API01",
+      "test": "Spring Boot and PostgreSQL health",
+      "result": "PASS"
+    },
+    {
+      "id": "AI01",
+      "test": "Python service loads all four crop models",
+      "result": "PASS"
+    },
+    {
+      "id": "API02",
+      "test": "Anonymous officer dashboard denied (401)",
+      "result": "PASS"
+    },
+    {
+      "id": "API03",
+      "test": "Anonymous farmer state denied (401)",
+      "result": "PASS"
+    },
+    {
+      "id": "API04",
+      "test": "Anonymous detection history denied (401)",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH01",
+      "test": "Public registration creates FARMER only",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH02",
+      "test": "Incorrect password denied (401)",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH03",
+      "test": "Farmer cannot open officer dashboard (403)",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH04",
+      "test": "Farmer can read bilingual officer guidance",
+      "result": "PASS"
+    },
+    {
+      "id": "SYNC01",
+      "test": "Save crop, task and follow-up to database and reload",
+      "result": "PASS"
+    },
+    {
+      "id": "SYNC02",
+      "test": "Second farmer cannot read first farmer's records",
+      "result": "PASS"
+    },
+    {
+      "id": "SYNC03",
+      "test": "Stale revision rejected (409)",
+      "result": "PASS"
+    },
+    {
+      "id": "SYNC04",
+      "test": "Invalid data rejected (400) without overwrite",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH05",
+      "test": "Logout revokes token (401)",
+      "result": "PASS"
+    },
+    {
+      "id": "AUTH06",
+      "test": "Correct password login and saved record persistence",
+      "result": "PASS"
+    }
+  ]
+}

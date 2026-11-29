@@ -1,0 +1,8 @@
+True / predicted,Bacterial leaf blight,Brown spot,Healthy,Leaf blast,Leaf scald,Narrow brown spot,Other or unsupported
+Bacterial leaf blight,4,1,6,0,1,5,0
+Brown spot,1,21,0,2,1,2,0
+Healthy,0,0,15,0,0,0,0
+Leaf blast,0,8,0,12,0,0,0
+Leaf scald,0,1,0,0,12,3,0
+Narrow brown spot,1,1,0,0,1,14,0
+Other or unsupported,0,0,0,0,0,0,59
