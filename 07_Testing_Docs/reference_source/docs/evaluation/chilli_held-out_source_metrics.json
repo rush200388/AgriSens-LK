@@ -1,0 +1,64 @@
+{
+  "samples": 123,
+  "raw_accuracy": 0.7967479674796748,
+  "labels": [
+    "Cercospora leaf spot",
+    "Healthy",
+    "Mite or thrips damage",
+    "Possible nutrient deficiency",
+    "Powdery mildew",
+    "Other or unsupported"
+  ],
+  "confusion_matrix": [
+    [
+      18,
+      0,
+      2,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      5,
+      1,
+      2,
+      0
+    ],
+    [
+      4,
+      4,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      44
+    ]
+  ],
+  "accepted_accuracy": 0.9354838709677419,
+  "confidence_coverage": 0.25203252032520324
+}
