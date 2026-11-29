@@ -1,0 +1,38 @@
+{
+  "samples": 255,
+  "raw_accuracy": 0.9607843137254902,
+  "labels": [
+    "Early blight",
+    "Late blight",
+    "Healthy",
+    "Other or unsupported"
+  ],
+  "confusion_matrix": [
+    [
+      86,
+      2,
+      0,
+      0
+    ],
+    [
+      4,
+      82,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      22,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      55
+    ]
+  ],
+  "accepted_accuracy": 0.9833333333333333,
+  "confidence_coverage": 0.7058823529411765
+}

@@ -1,0 +1,7 @@
+True / predicted,Cercospora leaf spot,Healthy,Mite or thrips damage,Possible nutrient deficiency,Powdery mildew,Other or unsupported
+Cercospora leaf spot,18,0,2,3,0,0
+Healthy,1,9,0,0,0,0
+Mite or thrips damage,0,8,5,1,2,0
+Possible nutrient deficiency,4,4,0,7,0,0
+Powdery mildew,0,0,0,0,15,0
+Other or unsupported,0,0,0,0,0,44

@@ -1,0 +1,12 @@
+True / predicted,Bacterial spot,Early blight,Late blight,Leaf mold,Septoria leaf spot,Spider mite damage,Target spot,Yellow leaf curl virus,Mosaic virus,Healthy,Other or unsupported
+Bacterial spot,157,8,2,0,7,0,0,0,0,0,1
+Early blight,0,115,6,1,9,1,11,1,1,6,1
+Late blight,0,9,153,2,0,0,8,0,0,2,1
+Leaf mold,3,3,1,131,1,2,1,0,1,0,1
+Septoria leaf spot,2,8,0,0,154,1,5,0,0,5,0
+Spider mite damage,0,0,0,0,0,153,9,1,0,11,1
+Target spot,0,2,0,0,3,4,154,0,0,12,0
+Yellow leaf curl virus,2,1,0,1,0,0,0,171,0,0,0
+Mosaic virus,0,0,0,1,0,2,1,0,52,0,0
+Healthy,0,0,0,0,0,0,1,0,0,174,0
+Other or unsupported,0,0,0,1,0,0,0,0,0,0,174
