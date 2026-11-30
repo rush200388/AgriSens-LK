@@ -1,0 +1,88 @@
+{
+  "evaluation": "Held-out source-image test; not independent Sri Lankan field validation",
+  "samples": 123,
+  "labels": [
+    "Cercospora leaf spot",
+    "Healthy",
+    "Mite or thrips damage",
+    "Possible nutrient deficiency",
+    "Powdery mildew",
+    "Other or unsupported"
+  ],
+  "raw_accuracy": 0.7967479674796748,
+  "confidence_coverage": 0.25203252032520324,
+  "accepted_accuracy": 0.9354838709677419,
+  "confusion_matrix": [
+    [
+      18,
+      0,
+      2,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      5,
+      1,
+      2,
+      0
+    ],
+    [
+      4,
+      4,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      44
+    ]
+  ],
+  "per_class_test_counts": {
+    "Cercospora leaf spot": 23,
+    "Healthy": 10,
+    "Mite or thrips damage": 16,
+    "Possible nutrient deficiency": 15,
+    "Powdery mildew": 15,
+    "Other or unsupported": 44
+  },
+  "per_class_recall": {
+    "Cercospora leaf spot": 0.782608695652174,
+    "Healthy": 0.9,
+    "Mite or thrips damage": 0.3125,
+    "Possible nutrient deficiency": 0.4666666666666667,
+    "Powdery mildew": 1.0,
+    "Other or unsupported": 1.0
+  },
+  "crop": "chilli",
+  "source": "https://huggingface.co/datasets/Project-AgML/COLD_chili_leaf_disease_classification",
+  "negative_source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "train_samples": 630,
+  "validation_samples": 137,
+  "split_seed": 42,
+  "grouping": "PlantVillage leaf IDs where available; HF originals image-level groups (plant IDs unavailable)"
+}

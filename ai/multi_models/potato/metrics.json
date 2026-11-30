@@ -1,0 +1,58 @@
+{
+  "evaluation": "Held-out source-image test; not independent Sri Lankan field validation",
+  "samples": 255,
+  "labels": [
+    "Early blight",
+    "Late blight",
+    "Healthy",
+    "Other or unsupported"
+  ],
+  "raw_accuracy": 0.9607843137254902,
+  "confidence_coverage": 0.7058823529411765,
+  "accepted_accuracy": 0.9833333333333333,
+  "confusion_matrix": [
+    [
+      86,
+      2,
+      0,
+      0
+    ],
+    [
+      4,
+      82,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      22,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      55
+    ]
+  ],
+  "per_class_test_counts": {
+    "Early blight": 88,
+    "Late blight": 88,
+    "Healthy": 24,
+    "Other or unsupported": 55
+  },
+  "per_class_recall": {
+    "Early blight": 0.9772727272727273,
+    "Late blight": 0.9318181818181818,
+    "Healthy": 0.9166666666666666,
+    "Other or unsupported": 1.0
+  },
+  "crop": "potato",
+  "source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "negative_source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "train_samples": 1058,
+  "validation_samples": 251,
+  "split_seed": 42,
+  "grouping": "PlantVillage leaf IDs where available; HF originals image-level groups (plant IDs unavailable)"
+}
