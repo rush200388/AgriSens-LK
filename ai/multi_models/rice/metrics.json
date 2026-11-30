@@ -1,0 +1,106 @@
+{
+  "evaluation": "Held-out source-image test; not independent Sri Lankan field validation",
+  "samples": 171,
+  "labels": [
+    "Bacterial leaf blight",
+    "Brown spot",
+    "Healthy",
+    "Leaf blast",
+    "Leaf scald",
+    "Narrow brown spot",
+    "Other or unsupported"
+  ],
+  "raw_accuracy": 0.8011695906432749,
+  "confidence_coverage": 0.19298245614035087,
+  "accepted_accuracy": 0.9090909090909091,
+  "confusion_matrix": [
+    [
+      4,
+      1,
+      6,
+      0,
+      1,
+      5,
+      0
+    ],
+    [
+      1,
+      21,
+      0,
+      2,
+      1,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      12,
+      3,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      14,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      59
+    ]
+  ],
+  "per_class_test_counts": {
+    "Bacterial leaf blight": 17,
+    "Brown spot": 27,
+    "Healthy": 15,
+    "Leaf blast": 20,
+    "Leaf scald": 16,
+    "Narrow brown spot": 17,
+    "Other or unsupported": 59
+  },
+  "per_class_recall": {
+    "Bacterial leaf blight": 0.23529411764705882,
+    "Brown spot": 0.7777777777777778,
+    "Healthy": 1.0,
+    "Leaf blast": 0.6,
+    "Leaf scald": 0.75,
+    "Narrow brown spot": 0.8235294117647058,
+    "Other or unsupported": 1.0
+  },
+  "crop": "rice",
+  "source": "https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification_bd",
+  "negative_source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "train_samples": 778,
+  "validation_samples": 159,
+  "split_seed": 42,
+  "grouping": "PlantVillage leaf IDs where available; HF originals image-level groups (plant IDs unavailable)"
+}
